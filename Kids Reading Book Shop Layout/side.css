@@ -1,0 +1,462 @@
+* {
+  margin: 0;
+  padding: 0;
+ font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+ body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0a1d4d;
+      color: #fff;
+      line-height: 1.6;
+     
+    }
+
+    /* ====== HEADER ====== */
+    .main-header {
+     
+      
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 60px;
+      margin-top: 50px; /* ✅ no top margin */
+      position: relative;
+      top: 0;
+      left: 0;
+      
+      z-index: 1000;
+  
+
+border: 3px solid #7A8CC4;
+  border-radius: 10px;
+  background-color: #061B54;
+  padding-left: 0px;
+  width: 100%;
+  height: 55px;
+    }
+
+    .logo img {
+      height: 38px;
+    }
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color: #7CB8FF; /* light blue hover */
+}
+.navbar{
+   flex: 1;
+      display: flex;
+      justify-content: center;
+      margin-left:470px;
+}
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 22px;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover {
+      color: #ffa94d;
+    }
+
+    .login-btn {
+      background-color: #ff7a00;
+      color: #fff;
+      padding: 8px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s ease;
+      border: none;
+      margin-right: 20px;
+    }
+
+    .login-btn:hover {
+      background-color: #e56b00;
+    }
+  /* ===== BOOK SECTION ===== */
+    .book-section {
+      background-color: #bcd4fa;
+      height: 15%;
+      margin-top: 100px;
+      border-radius: 8px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-top: 60px;
+       padding-bottom: 60px;
+    }
+
+
+#bookImage {
+  display: block;
+  height: auto;
+  opacity: 1;
+  transition: opacity .32s ease;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* 🔹 Default size for all images */
+#bookImage {
+  width: 90%;
+}
+
+/* 🔹 Special rule only for the first image */
+#bookImage[src*="Screenshot 2025-10-17 151257.png"] {
+  width:700px; /* make smaller only for the first image */
+}
+    /* Navigation Arrows */
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: #1a56d8;
+      color: white;
+      border: none;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 22px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: background 0.3s ease;
+    }
+
+    .arrow:hover {
+      background-color: #0e3c9a;
+    }
+
+    .arrow.left {
+      left: 25px;
+    }
+
+    .arrow.right {
+      right: 25px;
+    }
+
+    /* Exit Button */
+    .exit-btn {
+      position: absolute;
+      top: -70px;
+      right: 90px;
+      background-color: #ff7a00;
+      border: none;
+      color: white;
+      font-weight: bold;
+      padding: 11px 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      width: 85px;
+      font-size: 16px;
+    }
+
+    .exit-btn:hover {
+      background-color: #e56b00;
+    }
+    /* 🔹 Zoom-in-out animation */
+@keyframes zoomInOut {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.08) rotate(7deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+/* Apply zoom effect only for the first image */
+#bookImage.zoom-effect[src*="Screenshot 2025-10-17 151257.png"] {
+  animation: zoomInOut 1s ease-in-out;
+}
+.footer {
+  background-color: #0c315d; /* deep blue background */
+  color: #ffffff;
+  padding: 60px 80px 30px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Align columns properly */
+.footer-container {
+   display: flex;
+  justify-content: space-around;  /* even spacing but closer */
+  align-items: flex-start;
+  gap: 80px;  /* reduce from 40px between items */
+  margin-bottom: 20px;
+  max-width: 900px;  /* keeps columns closer in center */
+  margin-left: 20px;
+  margin-right: auto;}
+
+
+/* Column titles */
+.footer-column h4 {
+  color: #9ab5d3;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Column links */
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 17px;
+  transition: color 0.3s;
+    cursor: default;
+}
+
+
+.social h4{
+  font-size: 11;
+}
+/* Social icons */
+.social-icons a {
+  color: #ffffff;
+  margin-right: 15px;
+  font-size: 35px;
+  transition: color 0.3s;
+    cursor: default;
+}
+
+
+/* Divider line */
+.footer hr {
+  border: none;
+  border-top: 1px solid #40628c;
+  margin: 10px 0;
+}
+
+/* Bottom row */
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  font-size: 13px;
+  color: #ffffff;
+  opacity: 0.7;
+}
+
+.footer-bottom a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  color: #9ab5d3;
+  text-decoration:underline;
+  cursor: default;
+}
+.footer-column.social h4{
+  font-size: 10.5px;
+}
+.section-divider {
+   background-color: #03194F;;/* dark navy blue */
+  height: 50px;              /* thickness of the bar */
+  width: 100%;
+}
+/*media query*/
+
+/* ===============================
+   📱 RESPONSIVE MEDIA QUERIES
+   =============================== */
+
+/* --- For Tablets (max-width: 1024px) --- */
+@media (max-width: 1024px) {
+  .main-header {
+    padding: 16px 30px;
+  }
+
+  .navbar {
+    margin-left: 0;
+  }
+
+  .navbar ul {
+    gap: 40px;
+  }
+
+  .book-section {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  #bookImage {
+    width: 85%;
+  }
+
+  .exit-btn {
+    top: -60px;
+    right: 40px;
+  }
+
+  .footer-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+  }
+}
+
+/* --- For Small Tablets and Large Phones (max-width: 768px) --- */
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 20px;
+  }
+
+  .navbar {
+    margin-left: 0;
+    justify-content: center;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .navbar a {
+    font-size: 18px;
+  }
+
+  .login-btn {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+
+  .book-section {
+    margin-top: 60px;
+    padding: 30px 15px;
+    height: auto;
+  }
+
+  #bookImage {
+    width: 90%;
+    max-width: 500px;
+  }
+
+  .arrow {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .exit-btn {
+    top: -50px;
+    right: 20px;
+    width: 75px;
+    font-size: 15px;
+  }
+
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+/* --- For Mobile Phones (max-width: 480px) --- */
+@media (max-width: 480px) {
+  .main-header {
+    padding: 15px;
+  }
+
+  .logo img {
+    height: 30px;
+  }
+
+  .navbar ul {
+    gap: 10px;
+  }
+
+  .navbar a {
+    font-size: 16px;
+  }
+
+  .login-btn {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .book-section {
+    margin-top: 50px;
+    padding: 20px 10px;
+  }
+
+  #bookImage {
+    width: 95%;
+    max-width: 330px;
+  }
+
+  .arrow {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+  }
+
+  .exit-btn {
+    top: -45px;
+    right: 10px;
+    width: 70px;
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .footer-column h4 {
+    font-size: 14px;
+  }
+
+  .footer-column ul li a {
+    font-size: 15px;
+  }
+
+  .social-icons a {
+    font-size: 25px;
+  }
+
+  .section-divider {
+    height: 30px;
+  }
+}
